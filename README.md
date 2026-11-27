@@ -119,7 +119,6 @@ simple-calculator/
 The Simple Calculator application displays a user-friendly calculator interface with number buttons, arithmetic operators, a clear button, and an equal button.
 
 ---
-
 ## 💡RESULT
 
 Thus, the Simple Calculator application was developed successfully using React.js with a clean and responsive user interface.
