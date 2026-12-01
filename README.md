@@ -17,14 +17,14 @@ A responsive calculator application built using **React.js**, featuring basic ar
 
 ## 📅 EXPERIMENT DETAILS
 
-| Details | Information |
+|   Details |   Information |
 |:---|:---|
-| **Experiment No.** | 04 |
-| **Experiment Name** | Simple Calculator |
-| **Date** | 01/12/2026 |
-| **Name** | IYYAPPAN S |
-| **Register Number** | 212225230108 |
-| **Technology** | React.js |
+|   **Experiment No.** |   04 |
+|   **Experiment Name** |   Simple Calculator |
+|   **Date** |   01/12/2026 |
+|   **Name** |   IYYAPPAN S |
+|   **Register Number** |   212225230108 |
+|   **Technology** |   React.js |
 
 ---
 
@@ -32,7 +32,7 @@ A responsive calculator application built using **React.js**, featuring basic ar
 
 To develop a **Simple Calculator using React.js** with a clean, attractive, and responsive user interface, supporting basic arithmetic operations and physical keyboard inputs to ensure a smooth user experience.
 
----
+----
 
 ## ⚙️ ALGORITHM
 
