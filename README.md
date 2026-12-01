@@ -105,7 +105,7 @@ simple-calculator/
 └── README.md
 ```
 
-### <> Source Code
+### </> Source Code
 
 - `Calculator.js` – Contains the calculator component and functionality.
 - `Calculator.css` – Contains the calculator styling.
