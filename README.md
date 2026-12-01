@@ -1,93 +1,106 @@
-# Ex04 – Simple Calculator (React.js)
+# 🧮 Ex04 – Simple Calculator Using React.js
 
-## Date: 27-11-2026
+<div align="center">
 
-**Name: IYYAPPAN S** 
+### ⚡ Simple & Smart Calculator
 
-**Reg No :  212225230108** 
+A responsive calculator application built using **React.js**, featuring basic arithmetic operations, keyboard support, and an attractive user interface.
+
+![React](https://img.shields.io/badge/React.js-2026-61DAFB?style=for-the-badge&logo=react&logoColor=black)
+![JavaScript](https://img.shields.io/badge/JavaScript-ES6+-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![CSS3](https://img.shields.io/badge/CSS3-Styling-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Status](https://img.shields.io/badge/Status-Completed-success?style=for-the-badge)
+
+</div>
+
 ---
 
+## 📅 Experiment Details
 
+| Details | Information |
+|:---|:---|
+| **Experiment No.** | 04 |
+| **Experiment Name** | Simple Calculator |
+| **Date** | 01/12/2026 |
+| **Name** | IYYAPPAN S |
+| **Register Number** | 212225230108 |
+| **Technology** | React.js |
 
-## 🎯AIM
+---
 
-To develop a Simple Calculator using React.js with a clean and responsive design, ensuring a smooth user experience across different screen sizes.
+## 🎯 AIM
+
+To develop a **Simple Calculator using React.js** with a clean, attractive, and responsive user interface, supporting basic arithmetic operations and physical keyboard inputs to ensure a smooth user experience.
 
 ---
 
 ## ⚙️ ALGORITHM
 
-### STEP 1: Create a React App
+### 🔹 STEP 1: Create a React Application
+Create a new React application using Vite or Create React App.
 
-Create a new React application.
+### 🔹 STEP 2: Open the Terminal
 
-### STEP 2: Open the Terminal
-
-Run the following commands:
+Execute the following commands:
 
 ```bash
-npx create-react-app simple-calculator
+npm create vite@latest simple-calculator -- --template react
 cd simple-calculator
-npm start
+npm install
+npm run dev
 ```
 
-### STEP 3: Create Calculator Component
+### 🔹 STEP 3: Create Calculator Component
+Inside the `src/` folder, create the `App.jsx` file and define the calculator component using React.
 
-Inside the `src/` folder, create a new file named `Calculator.js` and define the basic structure of the calculator.
-
-### STEP 4: Design the User Interface
-
-Plan the calculator interface with the following components:
+### 🔹 STEP 4: Design the User Interface
+Create the calculator interface with the following components:
 
 - Display screen
 - Number buttons (0–9)
-- Arithmetic operators (+, -, *, /)
-- Clear button (C)
+- Arithmetic operators (+, −, ×, ÷)
+- Clear button (AC)
+- Delete button (⌫)
+- Decimal button (.)
 - Equal button (=)
 
-### STEP 5: Add CSS Styling
+### 🔹 STEP 5: Implement Calculator Functionality
+Use React's `useState()` hook to manage the display, previous number, selected operator, and calculation state.
 
-Create a new file named `Calculator.css` inside the `src/` folder and add the necessary styling to make the calculator attractive and responsive.
+### 🔹 STEP 6: Implement Keyboard Support
+Use the `useEffect()` hook and JavaScript keyboard events to enable physical keyboard and numeric keypad inputs.
 
-### STEP 6: Modify App.js
+### 🔹 STEP 7: Add CSS Styling
+Create `App.css` and `index.css` to provide an attractive appearance using gradients, button effects, spacing, and responsive layouts.
 
-Open `src/App.js` and import the `Calculator` component to display it on the webpage.
+### 🔹 STEP 8: Configure Main Application
+Open `main.jsx` and import the `App` component to render the calculator inside the root HTML element.
 
-### STEP 7: Start the Development Server
-
-Run the following command:
+### 🔹 STEP 9: Start the Development Server
 
 ```bash
-npm start
+npm run dev
 ```
 
-### STEP 8: Open in Browser
+### 🔹 STEP 10: Open in Browser
 
-Open the following URL in your browser:
+Open the local development URL:
 
-http://localhost:3000/
+```text
+http://localhost:5173/
+```
 
-### STEP 9: Test the Calculator
+### 🔹 STEP 11: Test the Calculator
+Perform different arithmetic operations using both mouse clicks and physical keyboard inputs.
 
-Enter numbers and perform arithmetic operations to verify the calculator's functionality.
-
-### STEP 10: Refine the Design
-
-Fix styling issues and adjust the placement of the calculator components.
-
-### STEP 11: Deploy the Website
-
-Prepare the React application for deployment.
-
-### STEP 12: Upload to GitHub Pages
-
-Upload the project to GitHub and deploy it using GitHub Pages for free hosting.
+### 🔹 STEP 12: Verify and Deploy
+Check the application for errors, refine the interface, and prepare the project for deployment.
 
 ---
 
 ## 💻 PROGRAM
 
-### Project Structure
+### 📁 Project Structure
 
 ```text
 simple-calculator/
@@ -95,30 +108,106 @@ simple-calculator/
 ├── public/
 │
 ├── src/
-│   ├── App.js
+│   ├── App.jsx
 │   ├── App.css
-│   ├── Calculator.js
-│   ├── Calculator.css
-│   └── index.js
+│   ├── index.css
+│   └── main.jsx
 │
+├── index.html
 ├── package.json
+├── package-lock.json
 └── README.md
 ```
 
-### </> Source Code
+### 📝 Source Code Description
 
-- `Calculator.js` – Contains the calculator component and functionality.
-- `Calculator.css` – Contains the calculator styling.
-- `App.js` – Renders the calculator component.
-- `App.css` – Contains the application styling.
+| File | Description |
+|:---|:---|
+| `App.jsx` | Contains calculator components and mathematical functionality. |
+| `App.css` | Provides calculator styling and button designs. |
+| `index.css` | Contains global CSS styling. |
+| `main.jsx` | Connects the React application to the HTML document. |
+| `index.html` | Provides the root HTML structure. |
+
+---
+
+## ✨ FEATURES
+
+| Feature | Description |
+|:---|:---|
+| 🔢 Number Input | Supports numbers from 0 to 9. |
+| ➕ Addition | Performs addition operations. |
+| ➖ Subtraction | Performs subtraction operations. |
+| ✖️ Multiplication | Performs multiplication operations. |
+| ➗ Division | Performs division operations. |
+| 🔄 Clear (AC) | Resets the calculator. |
+| ⌫ Delete | Removes the last entered digit. |
+| 🔸 Decimal | Supports decimal number calculations. |
+| ⌨️ Keyboard Support | Accepts physical keyboard and Numpad inputs. |
+| 🎨 Attractive UI | Uses gradient backgrounds and modern button styling. |
 
 ---
 
-## 📷 OUTPUT
+## ⌨️ KEYBOARD SHORTCUTS
 
-The Simple Calculator application displays a user-friendly calculator interface with number buttons, arithmetic operators, a clear button, and an equal button.
+The calculator supports both standard keyboard and numeric keypad inputs.
+
+| Keyboard Key | Function |
+|:---:|:---|
+| `0–9` | Enter numbers |
+| `+` | Addition |
+| `-` | Subtraction |
+| `*` | Multiplication |
+| `/` | Division |
+| `.` | Decimal point |
+| `Enter` | Calculate result |
+| `Backspace` | Delete last digit |
+| `Escape` | Clear calculator |
 
 ---
-## 💡RESULT
 
-Thus, the Simple Calculator application was developed successfully using React.js with a clean and responsive user interface.
+## 🧪 SAMPLE TEST CASES
+
+| Test No. | Input | Operation | Expected Output |
+|:---:|:---|:---|:---:|
+| 01 | 10 + 20 | Addition | 30 |
+| 02 | 50 - 25 | Subtraction | 25 |
+| 03 | 8 × 5 | Multiplication | 40 |
+| 04 | 100 ÷ 4 | Division | 25 |
+| 05 | 12.5 + 2.5 | Decimal Addition | 15 |
+| 06 | 10 ÷ 0 | Division by Zero | Error |
+
+---
+
+## 📸 OUTPUT
+
+### 🖥️ Simple Calculator Interface
+
+The application displays a modern calculator interface with:
+
+- Dark gradient background.
+- Glassmorphism calculator container.
+- Attractive number and operator buttons.
+- Interactive button animations.
+- Clear and delete functionality.
+- Physical keyboard and Numpad support.
+
+> 📷 **Insert your calculator application screenshot here.**
+
+---
+
+## 📊 RESULT
+
+Thus, the **Simple Calculator application was successfully developed using React.js** with a modern, responsive user interface, supporting basic arithmetic operations, decimal calculations, and physical keyboard inputs.
+
+---
+
+<div align="center">
+
+### 🎉 EXPERIMENT COMPLETED SUCCESSFULLY!
+
+**Developed with ❤️ using React.js**
+
+⚡ Learn • Build • Innovate ⚡
+
+</div>
